@@ -1,0 +1,9 @@
+# Ignore local data test folders
+data/
+
+# Ignore Excel outputs
+*.xlsx
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
